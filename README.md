@@ -729,17 +729,17 @@ Steps to contribute in this repository
         </a>
     </td>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
+        <a href=https://github.com/das-amit>
+            <img src=https://avatars.githubusercontent.com/u/91092039?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Amit Das/>
+            <br />
+            <sub style="font-size:14px"><b>Amit Das</b></sub>
+        </a>
+    </td>
+    <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/avishagoyal08>
             <img src=https://avatars.githubusercontent.com/u/90690345?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=avishagoyal08/>
             <br />
             <sub style="font-size:14px"><b>avishagoyal08</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
-        <a href=https://github.com/vaibhav0726>
-            <img src=https://avatars.githubusercontent.com/u/89084390?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Vaibhav Varshney/>
-            <br />
-            <sub style="font-size:14px"><b>Vaibhav Varshney</b></sub>
         </a>
     </td>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
@@ -803,17 +803,10 @@ Steps to contribute in this repository
         </a>
     </td>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
-        <a href=https://github.com/Alok-Khansali>
-            <img src=https://avatars.githubusercontent.com/u/75980074?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Alok Khansali/>
+        <a href=https://github.com/Shakti184>
+            <img src=https://avatars.githubusercontent.com/u/97889623?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Shakti Maddeshiya/>
             <br />
-            <sub style="font-size:14px"><b>Alok Khansali</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
-        <a href=https://github.com/das-amit>
-            <img src=https://avatars.githubusercontent.com/u/91092039?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Amit Das/>
-            <br />
-            <sub style="font-size:14px"><b>Amit Das</b></sub>
+            <sub style="font-size:14px"><b>Shakti Maddeshiya</b></sub>
         </a>
     </td>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
@@ -837,8 +830,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>PAKHI VASHISHTH</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/priyayadav19054>
             <img src=https://avatars.githubusercontent.com/u/104170851?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=priyayadav19054/>
@@ -846,6 +837,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>priyayadav19054</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/sameer-19>
             <img src=https://avatars.githubusercontent.com/u/63365261?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=sameer-19/>
@@ -881,8 +874,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Namrata</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/prabhatkrmishra>
             <img src=https://avatars.githubusercontent.com/u/34837643?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=PRABHAT KUMAR MISHRA/>
@@ -890,11 +881,20 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>PRABHAT KUMAR MISHRA</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/rai-m47>
             <img src=https://avatars.githubusercontent.com/u/115033416?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Rai_M/>
             <br />
             <sub style="font-size:14px"><b>Rai_M</b></sub>
+        </a>
+    </td>
+    <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
+        <a href=https://github.com/Alok-Khansali>
+            <img src=https://avatars.githubusercontent.com/u/75980074?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Alok Khansali/>
+            <br />
+            <sub style="font-size:14px"><b>Alok Khansali</b></sub>
         </a>
     </td>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
@@ -972,6 +972,13 @@ Steps to contribute in this repository
 </tr>
 <tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
+        <a href=https://github.com/SamratDawn>
+            <img src=https://avatars.githubusercontent.com/u/89309086?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Samrat Dawn/>
+            <br />
+            <sub style="font-size:14px"><b>Samrat Dawn</b></sub>
+        </a>
+    </td>
+    <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/satriii>
             <img src=https://avatars.githubusercontent.com/u/219723080?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=satriii/>
             <br />
@@ -983,20 +990,6 @@ Steps to contribute in this repository
             <img src=https://avatars.githubusercontent.com/u/85667548?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=SavvyShivam/>
             <br />
             <sub style="font-size:14px"><b>SavvyShivam</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
-        <a href=https://github.com/Shakti184>
-            <img src=https://avatars.githubusercontent.com/u/97889623?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Shakti Maddeshiya/>
-            <br />
-            <sub style="font-size:14px"><b>Shakti Maddeshiya</b></sub>
-        </a>
-    </td>
-    <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
-        <a href=https://github.com/SamratDawn>
-            <img src=https://avatars.githubusercontent.com/u/89309086?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Samrat Dawn/>
-            <br />
-            <sub style="font-size:14px"><b>Samrat Dawn</b></sub>
         </a>
     </td>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
@@ -1013,8 +1006,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>RASHIKA RAWAT</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/SegFault03>
             <img src=https://avatars.githubusercontent.com/u/86772172?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Niladri/>
@@ -1022,6 +1013,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Niladri</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Tausif121>
             <img src=https://avatars.githubusercontent.com/u/64072708?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Md Tausif Siddiqui/>
@@ -1057,8 +1050,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Bhushan K</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/aniruddho-mitra>
             <img src=https://avatars.githubusercontent.com/u/68218897?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Aniruddho Mitra/>
@@ -1066,6 +1057,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Aniruddho Mitra</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/SoyebSarkar>
             <img src=https://avatars.githubusercontent.com/u/96381266?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Soyeb Sarkar/>
@@ -1101,8 +1094,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Sweta Das</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/tamannasgh>
             <img src=https://avatars.githubusercontent.com/u/91528741?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Tamanna Sharma/>
@@ -1110,6 +1101,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Tamanna Sharma</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/tandrimasingha>
             <img src=https://avatars.githubusercontent.com/u/78292851?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Tandrima Singha/>
@@ -1145,8 +1138,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Timi</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/ayobami11>
             <img src=https://avatars.githubusercontent.com/u/64645351?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Ayobami Tunwase/>
@@ -1154,6 +1145,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Ayobami Tunwase</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Ultimateutkarsh11>
             <img src=https://avatars.githubusercontent.com/u/95978839?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Utkarsh Rai/>
@@ -1189,8 +1182,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Vinamra</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/vishalrock1912>
             <img src=https://avatars.githubusercontent.com/u/90962302?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Vishal/>
@@ -1198,6 +1189,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Vishal</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/EzalB>
             <img src=https://avatars.githubusercontent.com/u/59964395?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Rusheel Dalal/>
@@ -1233,8 +1226,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Sam</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Sanu1999>
             <img src=https://avatars.githubusercontent.com/u/64470115?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Sandeep V/>
@@ -1242,6 +1233,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Sandeep V</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Sanjanabharadwaj25>
             <img src=https://avatars.githubusercontent.com/u/77878089?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Sanjanabharadwaj25/>
@@ -1277,8 +1270,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Shitij Agrawal</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Shreya119>
             <img src=https://avatars.githubusercontent.com/u/80096242?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Shreya Gupta/>
@@ -1286,6 +1277,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Shreya Gupta</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/admirerr>
             <img src=https://avatars.githubusercontent.com/u/79766263?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Shubham Kashyap/>
@@ -1321,8 +1314,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>sohandiginnk</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/sohanagashimani>
             <img src=https://avatars.githubusercontent.com/u/73119181?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Sohan Agashimani/>
@@ -1330,6 +1321,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Sohan Agashimani</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/milimeetscode>
             <img src=https://avatars.githubusercontent.com/u/95537599?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Mili/>
@@ -1365,8 +1358,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>raju121097</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/rohinipatil89>
             <img src=https://avatars.githubusercontent.com/u/114460901?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=rohinipatil89/>
@@ -1374,6 +1365,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>rohinipatil89</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/rudraneel18>
             <img src=https://avatars.githubusercontent.com/u/64578089?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=RUDRANEEL DUTTA/>
@@ -1409,8 +1402,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>sanu-020</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/shrutij1247>
             <img src=https://avatars.githubusercontent.com/u/114980144?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=shrutij1247/>
@@ -1418,6 +1409,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>shrutij1247</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/snatchysquid>
             <img src=https://avatars.githubusercontent.com/u/46828285?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=snatchysquid/>
@@ -1453,8 +1446,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Kirtan Kushwah</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/vanshavenger>
             <img src=https://avatars.githubusercontent.com/u/76000026?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Vansh Chopra/>
@@ -1462,6 +1453,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Vansh Chopra</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/xoxo16>
             <img src=https://avatars.githubusercontent.com/u/92911893?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=ridhi16/>
@@ -1497,8 +1490,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Vishal Sharma</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/vishesh13byte>
             <img src=https://avatars.githubusercontent.com/u/66796715?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Vishesh Gupta/>
@@ -1506,6 +1497,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Vishesh Gupta</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Yasir323>
             <img src=https://avatars.githubusercontent.com/u/63918234?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Yasir Jafri/>
@@ -1541,8 +1534,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>ankit20214</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/arhum602>
             <img src=https://avatars.githubusercontent.com/u/57322092?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Arhum Khan/>
@@ -1550,6 +1541,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Arhum Khan</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/arpitghura>
             <img src=https://avatars.githubusercontent.com/u/41796013?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Arpit Ghura/>
@@ -1585,8 +1578,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>hruday007</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/jen-sjen>
             <img src=https://avatars.githubusercontent.com/u/66896414?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=jenna/>
@@ -1594,6 +1585,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>jenna</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/kshitij9896>
             <img src=https://avatars.githubusercontent.com/u/63043352?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=@devkshitij7/>
@@ -1629,8 +1622,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Nihar Bansal</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/surfacewatering>
             <img src=https://avatars.githubusercontent.com/u/76656060?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Nikita Singh/>
@@ -1638,6 +1629,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Nikita Singh</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/nilesh05apr>
             <img src=https://avatars.githubusercontent.com/u/65773314?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Nilesh Das/>
@@ -1673,8 +1666,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Anshuman Shukla</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/onelifefyi>
             <img src=https://avatars.githubusercontent.com/u/28507278?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Apoorv Chandrakar/>
@@ -1682,6 +1673,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Apoorv Chandrakar</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Aratrik-02>
             <img src=https://avatars.githubusercontent.com/u/75318952?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Aratrik Basak/>
@@ -1717,8 +1710,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Arya Gupta</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/geeky-auro>
             <img src=https://avatars.githubusercontent.com/u/83534307?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Auro Saswat Raj/>
@@ -1726,6 +1717,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Auro Saswat Raj</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Av-nish>
             <img src=https://avatars.githubusercontent.com/u/75440657?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Av-nish/>
@@ -1761,8 +1754,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Rik Chatterjee</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Danuragtiwari>
             <img src=https://avatars.githubusercontent.com/u/86867000?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=ANURAG TIWARI/>
@@ -1770,6 +1761,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>ANURAG TIWARI</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Dibendu-G>
             <img src=https://avatars.githubusercontent.com/u/68494949?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Dibendu G./>
@@ -1805,8 +1798,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>ARYAN GULATI</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/aayushgirdhar>
             <img src=https://avatars.githubusercontent.com/u/92024249?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Aayush Girdhar/>
@@ -1814,6 +1805,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Aayush Girdhar</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Abhiram-J>
             <img src=https://avatars.githubusercontent.com/u/76559668?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Abhiram J/>
@@ -1849,8 +1842,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Achintya Saxena</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/scopophobic>
             <img src=https://avatars.githubusercontent.com/u/66241061?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Adithyan/>
@@ -1858,6 +1849,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Adithyan</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/AdityaMandage>
             <img src=https://avatars.githubusercontent.com/u/75879189?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=TH3_4D1TY4/>
@@ -1893,8 +1886,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Akshay Gidwani</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/akshaykhatter>
             <img src=https://avatars.githubusercontent.com/u/30326830?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Akshay Khatter/>
@@ -1902,6 +1893,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Akshay Khatter</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/AmanDekate1>
             <img src=https://avatars.githubusercontent.com/u/101728835?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=AmanDekate1/>
@@ -1937,8 +1930,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Shrey Midha</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Mohammad-Palla>
             <img src=https://avatars.githubusercontent.com/u/77429079?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Mohammad Palla/>
@@ -1946,6 +1937,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Mohammad Palla</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/imtiyazMohammed>
             <img src=https://avatars.githubusercontent.com/u/68500325?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Mohammed Imtiyaz Ali/>
@@ -1981,8 +1974,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Muhammad Sameer Farooq</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Nakul1404>
             <img src=https://avatars.githubusercontent.com/u/114770205?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Nakul Bhangale/>
@@ -1990,6 +1981,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Nakul Bhangale</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/nayan22k>
             <img src=https://avatars.githubusercontent.com/u/76203030?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Nayan Koshta/>
@@ -2025,8 +2018,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>PranathiJyothi</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Prashantsetia>
             <img src=https://avatars.githubusercontent.com/u/66926991?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Prashantsetia/>
@@ -2034,6 +2025,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Prashantsetia</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/PratikAgrawal02>
             <img src=https://avatars.githubusercontent.com/u/99110383?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Pratik Agrawal/>
@@ -2069,8 +2062,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Raj </b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/Rituraj-13>
             <img src=https://avatars.githubusercontent.com/u/90104572?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Rituraj Dey/>
@@ -2078,6 +2069,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Rituraj Dey</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/durgesh-4526>
             <img src=https://avatars.githubusercontent.com/u/73772186?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Durgesh Sahu/>
@@ -2113,8 +2106,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Hiya Shivnani</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/jashanwarraich>
             <img src=https://avatars.githubusercontent.com/u/69632807?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Jashan Warraich/>
@@ -2122,6 +2113,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Jashan Warraich</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/jayesh-kumavat>
             <img src=https://avatars.githubusercontent.com/u/66684296?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Jayesh Kumavat/>
@@ -2157,8 +2150,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Aditya Shukla</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/kartikeytandon>
             <img src=https://avatars.githubusercontent.com/u/91780794?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Kartikey Tandon/>
@@ -2166,6 +2157,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Kartikey Tandon</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/kashishahuja2002>
             <img src=https://avatars.githubusercontent.com/u/55057608?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Kashish Ahuja/>
@@ -2201,8 +2194,6 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Lisha Kothari</b></sub>
         </a>
     </td>
-</tr>
-<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/MR-DHRUV>
             <img src=https://avatars.githubusercontent.com/u/96336775?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=Dhruv Gupta/>
@@ -2210,6 +2201,8 @@ Steps to contribute in this repository
             <sub style="font-size:14px"><b>Dhruv Gupta</b></sub>
         </a>
     </td>
+</tr>
+<tr>
     <td align="center" style="word-wrap: break-word; width: 150.0; height: 150.0">
         <a href=https://github.com/ManikSingh29>
             <img src=https://avatars.githubusercontent.com/u/97960222?v=4 width="100;"  style="border-radius:50%;align-items:center;justify-content:center;overflow:hidden;padding-top:10px" alt=ManikSingh29/>
